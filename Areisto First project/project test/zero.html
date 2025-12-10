@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-sheba | Medical Landing Page</title>
+
+    <link rel="stylesheet" href="zero.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header class="header" id="mainHeader">
+    <div class="logo">
+        <span class="logo-e">E</span>-sheba
+    </div>
+    <nav class="nav-links" id="navMenu">
+        <a href="#home" class="active-link">Home</a>
+        <a href="#specialists">Specialists</a>
+        <a href="#choose">Why Us</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#future-health">Health Future</a>
+    </nav>
+    <div class="nav-buttons">
+        <button class="btn-outline">Log in</button>
+        <button class="btn-primary">Sign up</button>
+    </div>
+    <div class="hamburger" id="hamburgerBtn" onclick="toggleMenu()">☰</div>
+</header>
+
+<section class="hero fade-in-section" id="home">
+    <div class="hero-container">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Find & Search Your <br><span class="highlight">Favourite</span> Doctor</h1>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sem velit viverra amet faucibus.</p>
+
+                <div class="search-box">
+                    <div class="search-input-group">
+                        <i class="fa-solid fa-user-doctor search-icon"></i>
+                        <select><option>Doctor’s Name</option></select>
+                        <i class="fa-solid fa-location-dot search-icon"></i>
+                        <select><option>Location</option></select>
+                    </div>
+                    <button class="search-btn"><i class="fa fa-search"></i></button>
+                </div>
+            </div>
+
+            <div class="hero-img">
+                <img src="/assets/s.png" alt="A smiling doctor">
+            </div>
+        </div>
+
+        <div class="stats-bar">
+            <div class="stats-item"><h2>24/7</h2><p>Online Support</p></div>
+            <div class="stats-item"><h2>100+</h2><p>Doctors</p></div>
+            <div class="stats-item"><h2>1M+</h2><p>Active Patients</p></div>
+        </div>
+    </div>
+</section>
+<section class="specialists fade-in-section" id="specialists">
+    <h2>Our Consulting Specialists</h2>
+    <div class="cards">
+        <div class="card">
+            <div class="icon-box"><i class="fa-solid fa-virus"></i></div>
+            <h3>Covid-19 Test</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sem velit viverra amet faucibus.</p>
+        </div>
+        <div class="card active">
+            <div class="icon-box"><i class="fa-solid fa-lungs"></i></div>
+            <h3>Heart Lungs</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sem velit viverra amet faucibus.</p>
+        </div>
+        <div class="card">
+            <div class="icon-box"><i class="fa-solid fa-bowl-food"></i></div>
+            <h3>Supplement</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sem velit viverra amet faucibus.</p>
+        </div>
+        <div class="card">
+            <div class="icon-box"><i class="fa-solid fa-brain"></i></div>
+            <h3>Mental Health</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sem velit viverra amet faucibus.</p>
+        </div>
+    </div>
+</section>
+
+
+<section class="choose fade-in-section" id="choose">
+    <div class="choose-img">
+        <img src="/assets/0.jpg" alt="Surgical operation">
+    </div>
+    <div class="choose-text">
+        <h2>Why You Choose Us?</h2>
+        <ul class="why-us-list">
+            <li><i class="fa-solid fa-check"></i> Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+            <li><i class="fa-solid fa-check"></i> Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+            <li><i class="fa-solid fa-check"></i> Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+            <li><i class="fa-solid fa-check"></i> Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+        </ul>
+        <p class="learn-more-link"><a href="#">Learn More &rarr;</a></p>
+    </div>
+</section>
+
+
+<section class="reviews fade-in-section" id="reviews">
+    <div class="reviews-container">
+        <div class="review-intro">
+            <h2>What <span class="highlight">Our Member's</span> Saying About Us</h2>
+            <p class="intro-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sem velit viverra amet faucibus.</p>
+            
+            <div class="review-stats">
+                <div class="avatar-group">
+                    <img src="/assets/i1.jpg" alt="User Avatar" class="avatar">
+                  <img src="/assets/i2.jpg" alt="User Avatar" class="avatar">
+                  <img src="/assets/i3.jpg" alt="User Avatar" class="avatar">
+                  <img src="/assets/i4.jpg" alt="User Avatar" class="avatar">
+                </div>
+                <p>100+ Reviews</p>
+            </div>
+        </div>
+
+        <div class="review-card large-card">
+            <div class="review-header">
+                <div class="reviewer-info">
+                    <img src="/assets/i5.jpg" alt="Jane Cooper" class="avatar-circle">
+                    <div>
+                        <h4>Jane Cooper</h4>
+                        <span class="review-date">12/4/17</span>
+                    </div>
+                </div>
+                <div class="rating">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+            </div>
+            <div class="review-content">
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sem velit viverra amet faucibus. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sem velit viverra amet faucibus. Lorem ipsum dolor sit amet.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section class="future-health fade-in-section" id="future-health">
+    <div class="future-health-container">
+        <div class="future-health-text">
+            <h2>The Future <br>of <span class="highlight">Quality Health</span></h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sem velit viverra amet faucibus. Auctor semper fermentum volutpat integer elit. In et noness et noness et noness et noness elit. In et noness et noness elit.</p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sem velit viverra amet faucibus. Auctor semper fermentum volutpat integer elit. Sed vitae ut tempus.</p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sem velit viverra amet faucibus.</p>
+            <p class="learn-more-link"><a href="#">Learn More &rarr;</a></p>
+        </div>
+        <div class="future-health-img">
+            <img src="/assets/5.jpg" alt="Doctor talking to a patient in a hospital bed.">
+        </div>
+    </div>
+</section>
+
+
+<section class="newsletter fade-in-section" id="newsletter">
+    <div class="newsletter-box-container">
+        <h2>Subscribe To Our Newsletter</h2>
+        <div class="newsletter-input-group">
+            <input type="email" placeholder="Enter your email">
+            <button><i class="fa fa-arrow-right"></i></button>
+        </div>
+    </div>
+</section>
+
+
+<footer class="footer fade-in-section">
+    <div class="footer-content">
+        <div class="col footer-logo-col">
+            <h3>E-sheba</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nec risus feugiat lectus risus sed ullamcorper. Auctor semper fermentum volutpat integer vel. In rhoncus elementum nunc, malesuada mi sed. Nibh est sit lobortis id semper.</p>
+            <div class="social-icons">
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+        </div>
+        <div class="col">
+            <h3>Useful Links</h3>
+            <a href="#">About Us</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Our Mission</a>
+            <a href="#">Our Team</a>
+        </div>
+        <div class="col">
+            <h3>Address</h3>
+            <img src="/assets/mp.png" alt="Map Location">
+        </div>
+    </div>
+    
+    <div class="footer-copyright">
+        <hr class="footer-separator">
+        <p>&copy; 2022 All Right Reserved</p>
+    </div>
+    
+    <div class="back-to-top-wrapper">
+        <button id="backToTop">Back To Top ↑</button>
+    </div>
+</footer>
+
+<script src="zero.js"></script>
+</body>
+</html>
